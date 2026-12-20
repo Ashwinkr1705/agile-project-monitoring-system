@@ -1,0 +1,22 @@
+{
+  "description": "Agile Project Monitoring and Review Management System - role-based dashboards, projects, tasks, sprints and reviews",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agile",
+    "project-monitoring",
+    "reviews",
+    "rest-api",
+    "react"
+  ],
+  "license": "MIT",
+  "main": "backend/server.js",
+  "name": "agile-project-monitoring-system",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
